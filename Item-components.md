@@ -1,4 +1,4 @@
-# Item components
+## Available components
 
 The table below provides a summary of all the currently available item components.
 
