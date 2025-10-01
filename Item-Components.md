@@ -1,6 +1,6 @@
 # Components
 
-Below are examples of code of how these components can be defined within a YAML configuration file.
+Below is a list of all the currently available item components with example of configuration.
 
 ## Type
 
