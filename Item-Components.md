@@ -1,6 +1,6 @@
 # Components
 
-Below is a list of all the currently available item components with example of configuration.
+Below is a list of all the currently available item components with examples of configuration.
 
 ## Type
 
