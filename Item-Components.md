@@ -1,40 +1,41 @@
 # Components
 
-The table below provides a summary of all the currently available item components.
-
-| **Component**       | **Constructors**                       | Version | Comment                              |
-|---------------------|----------------------------------------|---------|--------------------------------------|
-| Display Name        | `DisplayName(String)`                  | all     | Support for colors and placeholders. |
-| Lore                | `Lore(List<String>)`, `Lore(String[])` | all     | Support for colors and placeholders. |
-| Custom Model Data   | `CustomModelData(int)`                 | all     | -                                    |
-| Amount              | `Amount(int)`                          | all     | -                                    |
-| Damage / Durability | `Damage(int)`                          | all     | -                                    |
-| Glowing             | `Glow()`                               | < 1.21  | Add a glowing effect to the item.    |
-| Glint               | `Glint(boolean)`                       | >= 1.21 | Toggle the glint effect on the item. |
-| Hide Tooltip        | `HideTooltip()`                        | >= 1.21 | -                                    |
-| Tooltip Style       | `TooltipStyle(NamespacedKey)`          | >= 1.21 | -                                    |
-| Item Model          | `ItemModel(NamespacedKey)`             | >= 1.21 | -                                    |
-
-## Configuration
-
 Below are examples of code of how these components can be defined within a YAML configuration file.
 
-### Type
+## Type
 
+Set the item type.
+
+Configuration:
 ```yaml
 # See https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html.
 type: "DIAMOND"
 ```
 
-### Display name
+## Display name
 
+Add a display name to the item.
+
+Version: `all`
+
+Constructor: `DisplayName(String)`
+
+Configuration:
 ```yaml
-# This property supports colors (color codes, hex) and placeholders.
 display-name: "&6Display name"
 ```
 
-### Lore
+> This property supports colors (codes prefixed by the '&' symbol, hexadecimal codes) and placeholders.
 
+## Lore
+
+Add a lore to the item.
+
+Version: `all`
+
+Constructors: `Lore(List<String>)`, `Lore(String[])`
+
+Configuration:
 ```yaml
 # This property supports colors (color codes, hex) and placeholders.
 lore:
@@ -43,50 +44,108 @@ lore:
   - "line 3"
 ```
 
-### Custom Model Data
+> This property supports colors (codes prefixed by the '&' symbol, hexadecimal codes) and placeholders.
 
+## Custom Model Data
+
+Add a custom model data to the item.
+
+Version: `all`
+
+Constructor: `CustomModelData(int)`
+
+Configuration:
 ```yaml
 custom-model-data: <number>
 ```
 
-### Amount
+## Amount
 
+Set the amount of items.
+
+Version: `all`
+
+Constructor: `Amount(int)`
+
+Configuration:
 ```yaml
 amount: <number>
 ```
 
-### Damage / Durability
+## Damage / Durability
 
+Add damages to the item.
+
+Version: `all`
+
+Constructor: `Damage(int)`
+
+Configuration:
 ```yaml
 damage: <number>
 ```
 
-### Glowing
+## Glowing
 
+Add a glowing effect to the item.
+
+Version: `< 1.21`
+
+Constructor: `Glow()`
+
+Configuration:
 ```yaml
 glow: <true|false>
 ```
 
-### Glint
+## Glint
 
+Toggle the glint effect on the item.
+
+Version: `>= 1.21`
+
+Constructor: `Glint(boolean)`
+
+Configuration:
 ```yaml
 glint: <true|false>
 ```
 
-### Hide Tooltip
+## Hide Tooltip
 
+Hide the item tooltip.
+
+Version: `>= 1.21`
+
+Constructor: `HideTooltip()`
+
+Configuration:
 ```yaml
 hide-tooltip: <true|false>
 ```
 
-### Tooltip Style
+## Tooltip Style
 
+Add a custom tooltip style to the item.
+
+Version: `>= 1.21`
+
+Constructor: `TooltipStyle(NamespacedKey)`
+
+Configuration:
 ```yaml
 tooltip-style: "namespace:key"
 ```
 
-### Item Model
+## Item Model
 
+Add a custom model to the item.
+
+Version: `>= 1.21`
+
+Constructor: `ItemModel(NamespacedKey)`
+
+Configuration:
 ```yaml
 item-model: "namespace:key"
 ```
